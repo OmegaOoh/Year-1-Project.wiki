@@ -1,3 +1,2 @@
-Welcome to the Year-1-Project wiki!
+# Steam Game Market Analysis
 
-Project name and topic have not been decided at the moment.
