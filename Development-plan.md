@@ -1,6 +1,6 @@
-| Week | Major Work                                                                                                      |
-|------|-----------------------------------------------------------------------------------------------------------------|
-| 1    | Implement module to read and process data.                                                                      |
-| 2    | Implement main module's core method of model class                                                              |
-| 3    | implement a method in main module to summarize, filter and visualize data to be used in the application.        |
-| 4    | Implement GUI class and bind functionality of the application into the GUI element.                             |
+| Week | Major Work                                                                    |Goal                                                         |
+|------|-------------------------------------------------------------------------------|-------------------------------------------------------------|
+| 1    | Implement module to read and process data.                                    |                                                             |
+| 2    | Implement GUI module with controller and model to do data analytics           | Data storytelling page and some extra method for other page.|
+| 3    | Implement more method in all class to support all main features               | All main function of application are working                |
+| 4    | Fixed bugs                                                                    | Application working as expected and ready for release       | 
