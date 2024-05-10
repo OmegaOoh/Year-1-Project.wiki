@@ -6,7 +6,7 @@ This application summarizes information about the video game market based on dat
 * **Viewing specific video game details:** Get in-depth information about individual games.
 
 ----
-
+# Documentation
 * [Instruction](https://github.com/OmegaOoh/Year-1-Project/wiki/Instruction)
 * [Development Plan](https://github.com/OmegaOoh/Year-1-Project/wiki/Development-plan)
 * [UML Diagram](https://github.com/OmegaOoh/Year-1-Project/wiki/UML-class-diagram)
